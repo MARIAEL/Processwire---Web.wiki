@@ -94,4 +94,13 @@ Una vez descargado el archivo arrastrarlo a ELEGIR ARCHIVOS
 
 Ahora ir al final de la página y pulsar SAVE:  
 
-![](http://grabilla.com/0540e-eb03e847-fc2e-4829-b171-aa217dcae209.png)
+![](http://grabilla.com/0540e-eb03e847-fc2e-4829-b171-aa217dcae209.png)  
+
+Para poder operar en Processwire lo podemos hacer de tres maneras:  
+
+1.- Como Administrador (usaremos el navegador),  
+2.- Como cliente (usaremos el navegador), 
+
+![](http://grabilla.com/0540e-b1d8f626-115d-44fe-8776-280e70e56aed.png) 
+3.- Como programador (para lo que usaremos SublimeText y PHP).  
+
