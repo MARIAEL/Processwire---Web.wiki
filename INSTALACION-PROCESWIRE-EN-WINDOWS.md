@@ -58,3 +58,12 @@ Y clic en here.
 
 ![](http://grabilla.com/0540e-c1e850f7-7880-46b8-b803-604de6d9f938.png)
 
+
+Una vez hemos entrado, somos los administradores.  
+En el menú podemos seleccionar ACCES y podemos cambiar nuestra contraseña, crear roles y dar permisos para cada rol que creemos.  
+
+Ahora ir al menú y seleccionar MODULOS ---CORE --- ir a LANGUAJES INSTALL  
+
+![](http://grabilla.com/0540e-ba972e46-edd4-40be-9798-d2f31083dcf2.png)
+
+
