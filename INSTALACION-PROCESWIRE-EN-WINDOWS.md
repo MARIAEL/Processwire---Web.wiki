@@ -15,6 +15,9 @@ En la pantalla siguiente decirle next
 
 ![](http://grabilla.com/0540e-748b719a-2d01-41ce-a61b-357a927b5dd0.png)
 
+Cuando pida permiso para modificar el equipo decirle que sí.  
+
+
 
 En esta también  
 
