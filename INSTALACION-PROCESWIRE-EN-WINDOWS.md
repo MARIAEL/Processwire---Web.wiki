@@ -88,4 +88,6 @@ Ahora hacer clic en DOWNLOAD
 
 ![](http://grabilla.com/0540e-d1e997be-479c-4e2e-8e5d-8433becc8681.png)
 
+Una vez descargado el archivo arrastrarlo a ELEGIR ARCHIVOS  
 
+![](http://grabilla.com/0540e-ca39f794-20cf-418e-8f90-f9a83d469b0c.png)
