@@ -50,4 +50,6 @@ Hacer clic en GO TO APLICCATION.
 
 Y clic en here.  
 
-![](http://grabilla.com/0540e-9a2c666b-8ea5-4c3a-acb0-3efed2e52c78.html)
+![](http://grabilla.com/0540e-0c0e9a7a-c7b8-4336-9f90-9b1416112e72.png)
+
+
