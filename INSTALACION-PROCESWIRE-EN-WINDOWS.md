@@ -46,7 +46,7 @@ Cuando pida permiso para modificar el equipo decirle que sí.
 
 ![](http://grabilla.com/0540e-38db7b7c-f5da-4a72-a86b-fb4ed4e5dba2.png)
 
-Hacer clic en GO TO APLICCATION.  
+Hacer clic en GO TO APPLICATION.  
 
 Y clic en here.  
 
