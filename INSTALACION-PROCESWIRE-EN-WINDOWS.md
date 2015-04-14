@@ -101,6 +101,7 @@ Para poder operar en Processwire lo podemos hacer de tres maneras:
 1.- Como Administrador (usaremos el navegador),  
 2.- Como cliente (usaremos el navegador), 
 
-![](http://grabilla.com/0540e-b1d8f626-115d-44fe-8776-280e70e56aed.png) 
+![](http://grabilla.com/0540e-b1d8f626-115d-44fe-8776-280e70e56aed.png)   
+
 3.- Como programador (para lo que usaremos SublimeText y PHP).  
 
