@@ -31,3 +31,7 @@ En la siguiente completar lo requerido y no olvidar el nombre de usuario y contr
 ![](http://grabilla.com/0540e-bc1b17c6-c5b5-4933-bc91-bfa4dd857ab9.png)
 
 ![](http://grabilla.com/0540e-aa28c57b-76e8-467d-aa4a-fcce4f375a00.png)
+
+![](http://grabilla.com/0540e-0b8258d8-b9cd-4995-9fb2-3dc3c0fecf19.png)
+
+![](http://grabilla.com/0540e-e55b1acc-0e1a-4653-a556-9368e973f465.png)
