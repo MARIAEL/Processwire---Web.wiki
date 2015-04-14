@@ -71,5 +71,21 @@ Ahora ir al menú y seleccionar MODULOS ---CORE --- ir a LANGUAJES INSTALL
 ![](http://grabilla.com/0540e-a0d6d4b1-1141-4330-a278-7b8bdf86e578.png)
 
 
+![](http://grabilla.com/0540e-3ffa6677-9c8b-411d-86e6-f525d0c71e01.png)
+
+Hacer clic en  language packs 
+
+![](http://grabilla.com/0540e-cc80b300-aa0e-4d99-9e39-fcc4eaf7055c.png)
+
+
+Seleccionar:  
+
+ABOUT SPANISH (ES-ES) V.2
+
+Spanish (es-ES) language pack for ProcessWire 100% translated.  
+
+Ahora hacer clic en DOWNLOAD  
+
+![](http://grabilla.com/0540e-d1e997be-479c-4e2e-8e5d-8433becc8681.png)
 
 
