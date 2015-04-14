@@ -15,10 +15,6 @@ En la pantalla siguiente decirle next
 
 ![](http://grabilla.com/0540e-748b719a-2d01-41ce-a61b-357a927b5dd0.png)
 
-Cuando pida permiso para modificar el equipo decirle que sí.  
-
-
-
 En esta también  
 
 ![](http://grabilla.com/0540e-f47cccc1-d853-4b8f-9709-5aefe814630d.png)
@@ -44,3 +40,8 @@ En la siguiente completar lo requerido y no olvidar el nombre de usuario y contr
 ![](http://grabilla.com/0540e-10a6807c-562f-4e0c-8fce-e6decddb40e5.png)
 
 ![](http://grabilla.com/0540e-384bf5bf-a021-41e0-9993-3b7734c5fec1.png)
+
+
+Cuando pida permiso para modificar el equipo decirle que sí.  
+
+![](http://grabilla.com/0540e-38db7b7c-f5da-4a72-a86b-fb4ed4e5dba2.png)
