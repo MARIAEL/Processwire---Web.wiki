@@ -91,3 +91,7 @@ Ahora hacer clic en DOWNLOAD
 Una vez descargado el archivo arrastrarlo a ELEGIR ARCHIVOS  
 
 ![](http://grabilla.com/0540e-ca39f794-20cf-418e-8f90-f9a83d469b0c.png)
+
+Ahora ir al final de la página y pulsar SAVE:  
+
+![](http://grabilla.com/0540e-eb03e847-fc2e-4829-b171-aa217dcae209.png)
