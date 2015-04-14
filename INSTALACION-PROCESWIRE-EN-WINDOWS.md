@@ -66,4 +66,10 @@ Ahora ir al menú y seleccionar MODULOS ---CORE --- ir a LANGUAJES INSTALL
 
 ![](http://grabilla.com/0540e-ba972e46-edd4-40be-9798-d2f31083dcf2.png)
 
+![](http://grabilla.com/0540e-4d38bebf-04aa-4efc-a48d-e1be4e801c57.png)
+
+![](http://grabilla.com/0540e-a0d6d4b1-1141-4330-a278-7b8bdf86e578.png)
+
+
+
 
