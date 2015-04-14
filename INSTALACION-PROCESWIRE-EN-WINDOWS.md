@@ -24,4 +24,4 @@ En esta también
 
 En la siguiente completar lo requerido y no olvidar el nombre de usuario y contraseña  
 
-![](http://grabilla.com/0540e-db0faa05-02f1-414a-8440-384fd980b9f9.png)
+![](http://grabilla.com/0540e-4f932c0e-e2db-48ad-85ee-ed40fd302266.png)
