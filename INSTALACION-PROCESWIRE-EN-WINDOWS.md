@@ -9,3 +9,15 @@ Ejecutar local install.
 
 Cuando pregunte si le dejamos ejecutar cambios en nuestro equipo decirle que sí.  
 
+Cuando pregunte sobre el antivirus decirle que si.  
+
+En la pantalla siguiente decirle next  
+
+![](http://grabilla.com/0540e-748b719a-2d01-41ce-a61b-357a927b5dd0.png)
+
+
+En esta también  
+
+![](http://grabilla.com/0540e-f47cccc1-d853-4b8f-9709-5aefe814630d.png)
+
+![](http://grabilla.com/0540e-82874503-eea1-451a-8ccf-64505a55432a.png)
