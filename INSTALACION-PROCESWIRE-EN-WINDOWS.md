@@ -62,7 +62,7 @@ Y clic en here.
 Una vez hemos entrado, somos los administradores.  
 En el menú podemos seleccionar ACCES y podemos cambiar nuestra contraseña, crear roles y dar permisos para cada rol que creemos.  
 
-Ahora ir al menú y seleccionar MODULOS ---CORE --- ir a LANGUAJES INSTALL  
+Ahora ir al menú y seleccionar MODULOS ---CORE --- ir a LANGUAJE INSTALL  
 
 ![](http://grabilla.com/0540e-ba972e46-edd4-40be-9798-d2f31083dcf2.png)
 
