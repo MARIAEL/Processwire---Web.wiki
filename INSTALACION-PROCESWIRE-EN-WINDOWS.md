@@ -45,3 +45,5 @@ En la siguiente completar lo requerido y no olvidar el nombre de usuario y contr
 Cuando pida permiso para modificar el equipo decirle que sí.  
 
 ![](http://grabilla.com/0540e-38db7b7c-f5da-4a72-a86b-fb4ed4e5dba2.png)
+
+Hacer clic en GO TO APLICCATION.  
