@@ -25,3 +25,7 @@ En esta también
 En la siguiente completar lo requerido y no olvidar el nombre de usuario y contraseña  
 
 ![](http://grabilla.com/0540e-68f47f21-1393-4064-8587-8490660cc89d.png)
+
+![](http://grabilla.com/0540e-fe94c3c7-c60d-4fc4-8c3b-70b667ecc83e.png)
+
+![](http://grabilla.com/0540e-bc1b17c6-c5b5-4933-bc91-bfa4dd857ab9.png)
