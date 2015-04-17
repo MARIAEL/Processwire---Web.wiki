@@ -1,7 +1,7 @@
 Ahora hemos de vincular el menú de la portada con cada página que creemos.  
 Para ello creamos las páginas necesarias haciendo clic en  NUEVA  
 
-![](http://grabilla.com/05411-159f6487-e481-4212-9bd1-9b186898af20.png)
+![](http://grabilla.com/05411-9718e610-fb04-4c34-b2ed-a0fc1a328214.png)
 
 Una vez las hayamos creado, publicado y guardado, nos vamos a sublimetext y editamos el código de la web elegida como plantilla para ponerle el nombre de nuestras páginas y el vínculo de url para que nos lleven a las páginas deseadas desde el menú de inicio.  
 
