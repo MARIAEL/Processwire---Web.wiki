@@ -6,3 +6,7 @@ Luego vamos a la web de processwire y en el buscador ponemos csv
 
 ![](http://grabilla.com/05418-4c909707-a52e-4b38-a80b-c099198635f5.png)
 
+Entramos en IMPORT PAGES FROM CSV FILES y descargamos el archivo zip.  
+
+![](http://grabilla.com/05418-8805e559-b460-4a3d-9961-2ebd554946b9.png)
+
