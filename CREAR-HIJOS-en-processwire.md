@@ -19,7 +19,7 @@ De este modo quedar√≠an vinculados los hijos con el padre y desde el padre podr√
 
 ![](http://grabilla.com/05418-6fe1c1ec-743b-4b3b-8995-739b27b5a8d5.png)
 
-
+![](http://grabilla.com/05418-ba9c8c65-9439-4f9d-8d63-767b5a3dc650.png)
 
 
 
