@@ -10,3 +10,9 @@ Entramos en IMPORT PAGES FROM CSV FILES y descargamos el archivo zip.
 
 ![](http://grabilla.com/05418-8805e559-b460-4a3d-9961-2ebd554946b9.png)
 
+Volvemos a nuestro processwire y entramos en MODULOS y pegamos el nombre del módulo que obtenemos de la página de la descarga  
+
+![](http://grabilla.com/05418-ede80782-6044-4e65-ba3b-f644ed647d86.png)
+
+
+
