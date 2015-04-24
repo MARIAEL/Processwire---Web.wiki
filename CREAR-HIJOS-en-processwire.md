@@ -21,6 +21,10 @@ De este modo quedar√≠an vinculados los hijos con el padre y desde el padre podr√
 
 ![](http://grabilla.com/05418-ba9c8c65-9439-4f9d-8d63-767b5a3dc650.png)
 
+Hay que tener en cuenta que cada hijo ha de tener asignada la plantilla **servicio**  
+
+
+
 
 
 
