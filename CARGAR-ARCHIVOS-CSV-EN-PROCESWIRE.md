@@ -29,3 +29,6 @@ INSTALAR AHORA
 
 ENVIAR  
 
+Si vamos a CONFIGURACIÓN veremos que el nuevo módulo ya aparece.  
+
+![](http://grabilla.com/05418-ba4705a4-a013-4079-a471-ac11e4591381.png)
