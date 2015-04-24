@@ -32,3 +32,17 @@ ENVIAR
 Si vamos a CONFIGURACIÓN veremos que el nuevo módulo ya aparece.  
 
 ![](http://grabilla.com/05418-ba4705a4-a013-4079-a471-ac11e4591381.png)
+
+Entramos en el nuevo módulo y lo cumplimentamos  
+
+![](http://grabilla.com/05418-e880f1e2-c9ff-4913-863b-b626701001ca.png)
+
+Ahora tendríamos que hacer clic en MORE OPCIONS  
+
+![](http://grabilla.com/05418-19c1d991-b168-43f4-ba15-0b253e8a1926.png)
+
+![](http://grabilla.com/05418-e0fa9b85-8782-4acd-9f8d-8b983ef1e50b.png)
+
+Seleccionamos el archivo a importar y vamos al paso dos  
+
+![](http://grabilla.com/05418-3f059226-8bef-48c4-b101-85e345a76710.png)
