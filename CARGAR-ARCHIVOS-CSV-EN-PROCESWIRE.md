@@ -14,5 +14,11 @@ Volvemos a nuestro processwire y entramos en MODULOS y pegamos el nombre del mó
 
 ![](http://grabilla.com/05418-ede80782-6044-4e65-ba3b-f644ed647d86.png)
 
+![](http://grabilla.com/05418-44d90cf0-3fd8-4384-8743-a7c6acaab3a1.png)
+
+Hacemos clic en DESCARGAR E INSTALAR  
+
+![](http://grabilla.com/05418-c6d79df3-8389-48a6-a9bd-47b1c25f4bf3.png)
+
 
 
