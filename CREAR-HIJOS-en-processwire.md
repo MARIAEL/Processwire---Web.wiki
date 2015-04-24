@@ -11,6 +11,14 @@ El archivo servicios.php quedará así:
 
 ![](http://grabilla.com/05418-eddf82da-7edc-45f1-ae82-7f1fa54436c3.png)
 
+y el de servicio.php :  
+
+![](http://grabilla.com/05418-1f095963-84a6-4f74-a8e0-cf1c2d81728d.png)
+
+De este modo quedarían vinculados los hijos con el padre y desde el padre podríamos ver los hijos:  
+
+![](http://grabilla.com/05418-6fe1c1ec-743b-4b3b-8995-739b27b5a8d5.png)
+
 
 
 
