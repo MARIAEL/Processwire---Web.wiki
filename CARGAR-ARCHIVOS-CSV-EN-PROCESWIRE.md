@@ -21,4 +21,11 @@ Hacemos clic en DESCARGAR E INSTALAR
 ![](http://grabilla.com/05418-c6d79df3-8389-48a6-a9bd-47b1c25f4bf3.png)
 
 
+![](http://grabilla.com/05418-c88f81be-7629-4753-9e08-1ac9e8a190df.png)
+
+INSTALAR AHORA  
+
+![](http://grabilla.com/05418-4d6b51c6-52af-42f7-b6a5-4c771039afa0.png)
+
+ENVIAR  
 
