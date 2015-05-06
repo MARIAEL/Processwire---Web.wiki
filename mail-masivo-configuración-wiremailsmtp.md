@@ -1,1 +1,0 @@
-![](http://grabilla.com/05506-96ec8152-3a69-45ae-9b14-667e922a5c8a.png)
