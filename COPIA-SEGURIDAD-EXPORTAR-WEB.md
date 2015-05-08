@@ -14,3 +14,8 @@ Seleccionar el Class Name	ProcessExportProfile
 Y ahora vamos a Processwire y lo pegamos en esta pantalla  
 
 ![](http://grabilla.com/05508-d4481873-8195-4b90-b506-0a46177aac85.png)
+
+Seguir las indicaciones:  
+
+DESCARGAR E INSTALAR--INSTALAR AHORA--ENVIAR  
+
