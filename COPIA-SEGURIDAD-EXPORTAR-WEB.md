@@ -19,3 +19,16 @@ Seguir las indicaciones:
 
 DESCARGAR E INSTALAR--INSTALAR AHORA--ENVIAR  
 
+Ahora vamos a esta página de Processwire  y cumplimentamos los campos oportunos
+
+![](http://grabilla.com/05508-55746df2-800e-4696-b297-17d3c4a65f43.png)
+
+Luego seleccionar START EXPORT--CONTINUE
+
+![](http://grabilla.com/05508-1d87e055-d63d-4a2d-aa56-85c89e3ff4f0.png)
+
+Ahora pulsaremos DOWNLOAD y nos creará un archivo zip  
+
+![](http://grabilla.com/05508-1d87e055-d63d-4a2d-aa56-85c89e3ff4f0.png)
+
+
