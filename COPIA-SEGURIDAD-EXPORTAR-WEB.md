@@ -33,4 +33,6 @@ Ahora pulsaremos DOWNLOAD y nos creará un archivo zip
 
 ![](http://grabilla.com/05508-1d87e055-d63d-4a2d-aa56-85c89e3ff4f0.png)
 
+Este archivo es el que podemos trasladar en un dispositivo USB, por ejemplo, y arrastrarlo a una **nueva** instalación de processwire (que nos podemos descargar de la página oficial de processwire, elegiremos la versión master).  
 
+![](http://grabilla.com/05508-04df63bd-16e2-441c-91a2-60c821ff071d.png)
