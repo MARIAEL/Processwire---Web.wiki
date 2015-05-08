@@ -36,3 +36,5 @@ Ahora pulsaremos DOWNLOAD y nos creará un archivo zip
 Este archivo es el que podemos trasladar en un dispositivo USB, por ejemplo, y arrastrarlo a una **nueva** instalación de processwire (que nos podemos descargar de la página oficial de processwire, elegiremos la versión master).  
 
 ![](http://grabilla.com/05508-04df63bd-16e2-441c-91a2-60c821ff071d.png)
+
+Este archivo, una vez instalado en Processwire, lo comprimiríamos todo en un archivo zip y así lo podríamos subir al servidor.
