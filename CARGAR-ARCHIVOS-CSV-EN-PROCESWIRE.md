@@ -44,8 +44,13 @@ Ahora tendríamos que hacer clic en MORE OPCIONS
 
 ![](http://grabilla.com/0550b-e27479b8-9507-4d29-adc8-b0d4b678d241.png)
 
-![](http://grabilla.com/05418-e0fa9b85-8782-4acd-9f8d-8b983ef1e50b.png)
+![](http://grabilla.com/0550b-129d0df7-242a-44ca-bf39-a67ec8edcf5d.png)
 
 Seleccionamos el archivo a importar y vamos al paso dos  
 
 ![](http://grabilla.com/05418-3f059226-8bef-48c4-b101-85e345a76710.png)
+
+En el paso dos tendríamos que conectar los campos de nuestro archivo con los de la plantilla  
+
+![](http://grabilla.com/0550b-61ae0a66-d673-401d-a98f-ee9f4c89c7ca.png)
+
