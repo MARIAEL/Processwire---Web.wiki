@@ -1,10 +1,8 @@
 El documento excel (mejorlo hemos de GUARDAR COMO csv (separado por comas)  
 
-![](http://grabilla.com/05418-b6eedb28-16db-4142-a9e4-7b207c358644.png)
-
-Luego vamos a la web de processwire y en el buscador ponemos csv
-
 ![](http://grabilla.com/0550b-5fd1f609-dc7b-45a7-8ea2-b5ac73005c50.png)
+
+Luego vamos a la web de processwire y en el buscador ponemos csv  
 
 Entramos en IMPORT PAGES FROM CSV FILES y descargamos el archivo zip.  
 
