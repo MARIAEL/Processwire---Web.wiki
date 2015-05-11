@@ -54,3 +54,15 @@ En el paso dos tendríamos que conectar los campos de nuestro archivo con los de
 
 ![](http://grabilla.com/0550b-61ae0a66-d673-401d-a98f-ee9f4c89c7ca.png)
 
+Aquellos campos que no vinculemos no serán importados.  
+
+Después pulsamos  
+
+![](http://grabilla.com/0550b-bcff7cdb-4c57-4457-9141-410c40b2e46f.png)
+
+Después podremos ver que nos ha importado las páginas (hijos) que hemos solicitado   
+
+![](http://grabilla.com/0550b-21bf5572-e159-4dde-a158-b11f5fd1fcbb.png)
+
+El siguiente paso será ir a crear en php el código que nos vincule todos los hijos con la plantilla padre.  
+
