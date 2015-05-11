@@ -42,7 +42,7 @@ Entramos en el nuevo módulo y lo cumplimentamos
 
 Ahora tendríamos que hacer clic en MORE OPCIONS  
 
-![](http://grabilla.com/05418-19c1d991-b168-43f4-ba15-0b253e8a1926.png)
+![](http://grabilla.com/0550b-e27479b8-9507-4d29-adc8-b0d4b678d241.png)
 
 ![](http://grabilla.com/05418-e0fa9b85-8782-4acd-9f8d-8b983ef1e50b.png)
 
