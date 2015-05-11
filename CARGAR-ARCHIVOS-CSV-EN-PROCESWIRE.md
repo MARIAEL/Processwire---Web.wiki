@@ -4,7 +4,7 @@ El documento excel (mejorlo hemos de GUARDAR COMO csv (separado por comas)
 
 Luego vamos a la web de processwire y en el buscador ponemos csv
 
-![](http://grabilla.com/05418-4c909707-a52e-4b38-a80b-c099198635f5.png)
+![](http://grabilla.com/0550b-5fd1f609-dc7b-45a7-8ea2-b5ac73005c50.png)
 
 Entramos en IMPORT PAGES FROM CSV FILES y descargamos el archivo zip.  
 
