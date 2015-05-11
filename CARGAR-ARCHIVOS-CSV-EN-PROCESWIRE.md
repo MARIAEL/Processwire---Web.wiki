@@ -1,10 +1,15 @@
-El documento excel (mejorlo hemos de GUARDAR COMO csv (separado por comas)  
+El documento excel (mejor utilizar libre office, porque ya nos lo guarda separándolo con comas )lo hemos de GUARDAR COMO  csv (separado por comas)  
 
 ![](http://grabilla.com/0550b-5fd1f609-dc7b-45a7-8ea2-b5ac73005c50.png)
 
+Si partimos de un excel, es posible que al **guardarlo como** no nos lo guarde correctamente, en tal caso podemos o abrirlo con Libre Office o con Sublimetext:  
+creando un archivo nuevo en Sublime y arrastrando desde el escritorio el archivo excel.  
+Luego tendríamos que cambiar todos los **;** (seleccionar el primero y luego **Ctrl** **d** todos los demás) a **;**  
+Lo guardamos en el escritorio para posteriormente exportarlo.  
+
 Luego vamos a la web de processwire y en el buscador ponemos csv  
 
-Entramos en IMPORT PAGES FROM CSV FILES y descargamos el archivo zip.  
+Entramos en IMPORT PAGES FROM CSV FILES y descargamos el archivo zip  (también podemos copiar el **classname** y lo pegarlo en el lugar correspondiente).  
 
 ![](http://grabilla.com/05418-8805e559-b460-4a3d-9961-2ebd554946b9.png)
 
