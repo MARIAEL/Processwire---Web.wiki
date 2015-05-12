@@ -6,7 +6,8 @@ y crear un nuevo rol con los permisos para el nuevo usuario.
 
 ![](http://grabilla.com/0550c-9acf7956-1769-424c-abd7-d2c79b22560d.png)
 
-Luego vamos a la plantilla y damos los roles que oportunos.  
+Luego vamos a la plantilla y damos los roles oportunos.  
 
 ![](http://grabilla.com/0550c-4ca4a46b-089d-46d1-97bd-730fba176603.png)
+
 
