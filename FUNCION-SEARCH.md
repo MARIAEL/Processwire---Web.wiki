@@ -20,3 +20,4 @@ y cuando buscamos un término nos saca un listado
 
 Ahora hemos de editar el código php para que cuando seleccionemos alguno de ellos nos lleve a su página  
 
+![](http://grabilla.com/0550e-b2cf9393-674a-45ee-b844-3376c3ac3072.png)
