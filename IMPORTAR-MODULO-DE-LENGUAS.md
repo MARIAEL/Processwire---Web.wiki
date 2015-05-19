@@ -12,35 +12,10 @@ Lo descargamos o copiamos el **class name**
 
 Una vez hecho esto vamos a processwire a la siguiente ruta  
 
-Ahora ir al menú y seleccionar MODULOS ---CORE --- ir a LANGUAJE--INSTALL  
+** MODULOS ---CORE --- ir a LANGUAJE**    
 
-![](http://grabilla.com/0540e-ba972e46-edd4-40be-9798-d2f31083dcf2.png)
+![](http://grabilla.com/05513-c302eedb-db92-4938-b133-43cb9f51a921.png)
 
-![](http://grabilla.com/0540e-4d38bebf-04aa-4efc-a48d-e1be4e801c57.png)
-
-![](http://grabilla.com/0540e-a0d6d4b1-1141-4330-a278-7b8bdf86e578.png)
-
-
-![](http://grabilla.com/0540e-3ffa6677-9c8b-411d-86e6-f525d0c71e01.png)
-
-Hacer clic en  language packs 
-
-![](http://grabilla.com/0540e-cc80b300-aa0e-4d99-9e39-fcc4eaf7055c.png)
-
-
-Seleccionar:  
-
-ABOUT SPANISH (ES-ES) V.2
-
-Spanish (es-ES) language pack for ProcessWire 100% translated.  
-
-Ahora hacer clic en DOWNLOAD  
-
-![](http://grabilla.com/0540e-d1e997be-479c-4e2e-8e5d-8433becc8681.png)
-
-Una vez descargado el archivo arrastrarlo a ELEGIR ARCHIVOS  
-
-![](http://grabilla.com/0540e-ca39f794-20cf-418e-8f90-f9a83d469b0c.png)
 
 
 Ahora ir al final de la página y pulsar SAVE:  
