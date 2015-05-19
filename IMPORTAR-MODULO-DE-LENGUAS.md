@@ -2,6 +2,16 @@ Para cambiar el idioma de Processwire hemos de ir a la web de processwire.com y 
 
 ![](http://grabilla.com/05513-bc4f3558-50af-4364-8438-6b35586c3836.png)
 
+Seleccionamos  
+
+![](http://grabilla.com/05513-5f216272-15af-4293-9541-e6ddfea9efee.png)
+
+Lo descargamos o copiamos el **class name**
+
+![](http://grabilla.com/05513-c5c00b9f-4161-4548-87f4-4ecc336192e0.png)
+
+Una vez hecho esto vamos a processwire a la siguiente ruta  
+
 Ahora ir al menú y seleccionar MODULOS ---CORE --- ir a LANGUAJE--INSTALL  
 
 ![](http://grabilla.com/0540e-ba972e46-edd4-40be-9798-d2f31083dcf2.png)
@@ -31,17 +41,6 @@ Ahora hacer clic en DOWNLOAD
 Una vez descargado el archivo arrastrarlo a ELEGIR ARCHIVOS  
 
 ![](http://grabilla.com/0540e-ca39f794-20cf-418e-8f90-f9a83d469b0c.png)
-
-Seleccionamos  
-
-![](http://grabilla.com/05513-5f216272-15af-4293-9541-e6ddfea9efee.png)
-
-Lo descargamos o copiamos el **class name**
-
-![](http://grabilla.com/05513-c5c00b9f-4161-4548-87f4-4ecc336192e0.png)
-
-Una vez hecho esto vamos a processwire a la siguiente ruta  
-
 
 
 Ahora ir al final de la página y pulsar SAVE:  
