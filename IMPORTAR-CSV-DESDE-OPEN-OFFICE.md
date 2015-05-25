@@ -12,5 +12,5 @@ En codificación seleccionar utf-8
 
 ![](http://grabilla.com/05519-02633974-8ba4-4563-9005-5cfe9a2dc0ce.png)
 
-Ahora ir a processwire y proceder como se indica en la página anterior  
+Ahora ir a processwire y proceder como se indica en la página CARGAR ARCHIVOS CSV EN PROCESWIRE 
 
